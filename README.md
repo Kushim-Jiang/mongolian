@@ -50,6 +50,17 @@ UTN_REVISION=5 npm run build
 
 The front page is edited by hand: copy the file of the previous revision, update its version, date, and Contents link, and add the summary of the new revision to its Modifications section. The detailed list of the changes goes in [`docs/modifications.mdx`](docs/modifications.mdx).
 
+## Future work
+
+Four pieces of the chapters on shaping are planned and not written yet:
+
+- **The Todo long vowel sign** (`lvs`): a closer treatment of the sign, which behaves as a base character in some contexts and as part of a ligature in others.
+- **Ligatures**: a table of the required and optional ligatures of each writing system, giving the written units that compose each one and the position it is written at. The data is already in [`data/ligatures.ts`](data/ligatures.ts) — 220 required and 16 optional entries — and the library composes the substitutions from it in phase IIb, but no page renders it.
+- **The twelve headings** (十二字头): the traditional classification of the letters, mapped onto the written units of each writing system.
+- **The national standards**: a comparison of the successive editions of the Chinese national standards for the script, in the manner of the work comparisons in [`docs/comparison.mdx`](docs/comparison.mdx).
+
+Two things are deliberately left out. Shaping examples are not planned as a chapter of their own: the [Toolchain](https://mongolian.kushim.workers.dev/#toolchain) section already introduces the pipeline that produces them. OpenType lookup tables are not planned either: a lookup table belongs to a particular font, not to the model this document specifies.
+
 ## Contributing
 
 [`CONTRIBUTING.md`](CONTRIBUTING.md) covers the development environment of each part of the repository.
